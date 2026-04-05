@@ -1,0 +1,5 @@
+{
+  "name": "Bangla Dialect Inventory Manager",
+  "description": "Voice-controlled inventory management system supporting various Bangladeshi dialects (Dhaka, Chattogram, Sylhet, etc.) with real-time updates and NLP-based intent extraction.",
+  "requestFramePermissions": ["microphone"]
+}
